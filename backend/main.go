@@ -29,6 +29,10 @@ func helloHandler(w http.ResponseWriter, r *http.Request) {
 	fmt.Fprintln(w, "Server is running")
 }
 
+func loginHandler(){
+	
+}
+
 func main() {
 	var err error
 	oauthConfig, err = loadOAuthConfig("credentials.json")
